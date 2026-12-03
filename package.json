@@ -50,9 +50,13 @@
     "eslint-plugin-react-native-globals": "^0.1.1"
   },
   "resolutions": {
-    "mkdirp": "0.5.6"
+    "mkdirp": "0.5.6",
+    "**/foreground-child/cross-spawn": "6.0.10"
   },
   "overrides": {
-    "mkdirp": "0.5.6"
+    "mkdirp": "0.5.6",
+    "foreground-child": {
+      "cross-spawn": "6.0.10"
+    }
   }
 }
